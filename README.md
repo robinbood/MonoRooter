@@ -1,21 +1,8 @@
-# bun-react-template
+# Meet  **Monorooter**
 
-To install dependencies:
+What is this shit?
 
-```bash
-bun install
-```
+_I created it for a number of things_
+*   i want it to be a guide to some So let"s begin 
 
-To start a development server:
-
-```bash
-bun dev
-```
-
-To run for production:
-
-```bash
-bun start
-```
-
-This project was created using `bun init` in bun v1.2.23. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+*   when choosing APIs REST is your best friend,especially if you are designing the 
