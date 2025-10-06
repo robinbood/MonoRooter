@@ -1,20 +1,15 @@
+import { Routes,Route } from "react-router";
 import "./index.css";
 
-import logo from "./logo.svg";
-import reactLogo from "./react.svg";
 
 export function App() {
   return (
-    <div className="app">
-      <div className="logo-container">
-        
-      </div>
-
-      <h1>Bun + React</h1>
-      <p>
-        Edit <code>src/App.tsx</code> and save to test HMR
-      </p>
-    </div>
+    <Routes>
+      <Route path="/" element={} ></Route>
+      <Route></Route>
+      <Route></Route>
+      <Route></Route>
+    </Routes>
   );
 }
 
